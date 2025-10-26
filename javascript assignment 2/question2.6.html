@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Movie Rating Tracker</title>
+</head>
+<body>
+  <h1>Movie Rating Tracker</h1>
+  <script>
+    let movies = [];
+    let numMovies = parseInt(prompt("How many movies do you want to rate?"));
+
+    for (let i = 0; i < numMovies; i++) {
+      let title = prompt("Enter the title of movie " + (i + 1) + ":");
+      let rating = parseFloat(prompt("Enter your rating for " + title + " (1 to 5):"));
+      
+      let movie = {
+        title: title,
+        rating: rating
+      };
+      movies.push(movie);
+    }
+
+    movies.sort(function(a, b) {
+      return b.rating - a.rating;
+    });
+
+    let highestRated = movies[0];
+
+    document.write("<h2>Sorted Movie List (Highest to Lowest Rating):</h2>");
+    for (let m of movies) {
+      document.write("Title: " + m.title + " - Rating: " + m.rating + "<br>");
+    }
+
+    document.write("<h2>Highest Rated Movie:</h2>");
+    document.write("Title: " + highestRated.title + "<br>");
+    document.write("Rating: " + highestRated.rating);
+  </script>
+</body>
+</html>

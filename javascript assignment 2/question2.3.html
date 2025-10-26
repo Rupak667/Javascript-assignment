@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Even Numbers Extractor</title>
+</head>
+<body>
+  <h1>Even Numbers Extractor</h1>
+  <script>
+    let numbers = [];
+    let addMore = true;
+
+    while (addMore) {
+      let num = parseInt(prompt("Enter a number:"));
+      numbers.push(num);
+      let more = prompt("Do you want to add another number? (yes/no):");
+      if (more.toLowerCase() !== "yes") {
+        addMore = false;
+      }
+    }
+
+    document.write("<h2>Even Numbers:</h2>");
+    for (let n of numbers) {
+      if (n % 2 === 0) {
+        document.write(n + "<br>");
+      }
+    }
+
+    document.write("<h3>End of the program.</h3>");
+  </script>
+</body>
+</html>

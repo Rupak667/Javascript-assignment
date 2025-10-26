@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Array Operations</title>
+</head>
+<body>
+  <h1>Array Operations</h1>
+  <script>
+    let numbers = [];
+
+    for (let i = 1; i <= 5; i++) {
+      let num = parseFloat(prompt("Enter number " + i + ":"));
+      numbers.push(num);
+    }
+
+    console.log("Numbers array:", numbers);
+
+    let checkNum = parseFloat(prompt("Enter a number to check if it is in the array:"));
+
+    if (numbers.includes(checkNum)) {
+      console.log("The number " + checkNum + " is found in the array.");
+    } else {
+      console.log("The number " + checkNum + " is not found in the array.");
+    }
+
+    numbers.pop();
+    console.log("Array after removing the last number:", numbers);
+
+    numbers.sort(function(a, b) {
+      return a - b;
+    });
+
+    console.log("Sorted array (ascending):", numbers);
+  </script>
+</body>
+</html>

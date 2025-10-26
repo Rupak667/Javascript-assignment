@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sort Array with Order</title>
+</head>
+<body>
+  <h1>Sort Array with Ascending or Descending Order</h1>
+  <script>
+    function sortArray(numbers, order) {
+      let sorted = numbers.slice().sort(function(a, b) {
+        if (order === "asc") {
+          return a - b;
+        } else if (order === "desc") {
+          return b - a;
+        } else {
+          console.log("Invalid order. Please use 'asc' or 'desc'.");
+          return 0;
+        }
+      });
+      return sorted;
+    }
+
+    let arr1 = [34, 12, 56, 7, 89, 23];
+    console.log("Original array:", arr1);
+    console.log("Sorted ascending:", sortArray(arr1, "asc"));
+    console.log("Sorted descending:", sortArray(arr1, "desc"));
+
+    let arr2 = [5, 15, 2, 50, 20];
+    console.log("Original array:", arr2);
+    console.log("Sorted ascending:", sortArray(arr2, "asc"));
+    console.log("Sorted descending:", sortArray(arr2, "desc"));
+  </script>
+</body>
+</html>

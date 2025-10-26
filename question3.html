@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Triangle Type Checker</title>
+</head>
+<body>
+  <h1>Triangle Type Checker</h1>
+  <script>
+    let a = parseFloat(prompt("Enter the length of side a:"));
+    let b = parseFloat(prompt("Enter the length of side b:"));
+    let c = parseFloat(prompt("Enter the length of side c:"));
+
+    if ((a + b > c) && (a + c > b) && (b + c > a)) {
+      if (a === b && b === c) {
+        document.write("The triangle is Equilateral.");
+      } else if ((a === b && a !== c) || (a === c && a !== b) || (b === c && b !== a)) {
+        document.write("The triangle is Isosceles.");
+      } else if (a !== b && b !== c && a !== c) {
+        document.write("The triangle is Scalene.");
+      }
+    } else {
+      document.write("The given sides do not form a valid triangle.");
+    }
+  </script>
+</body>
+</html>

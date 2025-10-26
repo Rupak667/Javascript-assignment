@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sort Array Function</title>
+</head>
+<body>
+  <h1>Sort Array Function</h1>
+  <script>
+    function sortArray(arr) {
+      let sorted = arr.slice().sort(function(a, b) {
+        return a - b;
+      });
+      return sorted;
+    }
+
+    let numbers = [45, 12, 78, 3, 29, 56];
+    console.log("Original array:", numbers);
+
+    let sortedNumbers = sortArray(numbers);
+    console.log("Sorted array (ascending):", sortedNumbers);
+  </script>
+</body>
+</html>
